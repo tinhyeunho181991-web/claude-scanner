@@ -1,0 +1,10 @@
+
+#!name=Claude SKU Scanner
+#!desc=Read-only App Store metadata test
+#!author=Claude Deal Hunter
+
+[Script]
+ClaudeScanner = type=http-response, pattern=^https:\/\/itunes\.apple\.com\/lookup\?.*id=6473753684, script-path=https://raw.githubusercontent.com/tinhyeunho181991-web/claude-scanner/main/claude-sku-scanner.js, requires-body=true, timeout=30
+
+[MITM]
+hostname = %APPEND% itunes.apple.com
